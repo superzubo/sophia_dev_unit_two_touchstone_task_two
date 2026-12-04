@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact &amp; Pre-Orders</title>
+</head>
+<body>
+  <header>
+    <img src="assets/Bakery_c/bakery-logo_c.png" alt="North Star Bakery emblem featuring a wheat stalk and star">
+    <h1>Contact &amp; Pre-Orders</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Send an Inquiry or Pre-Order Request</h2>
+      <p>
+        Planning a weekend brunch, reserving loaves for pickup, or asking about an event cake? Complete the form
+        below and our team will reply within one business day to confirm your request.
+      </p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Contact Information</legend>
+          <p>
+            <label for="customer-name">Full Name (required):</label><br>
+            <input type="text" id="customer-name" name="customer_name" required minlength="2" maxlength="80" placeholder="e.g., Jordan Taylor">
+          </p>
+          <p>
+            <label for="customer-email">Email Address (required):</label><br>
+            <input type="email" id="customer-email" name="customer_email" required placeholder="you@example.com">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pre-Order or Inquiry Details</legend>
+          <p>
+            <label for="request-type">Request Type (required):</label><br>
+            <select id="request-type" name="request_type" required>
+              <option value="">-- Please choose an option --</option>
+              <option value="pre-order">Pre-Order Request</option>
+              <option value="event-cake">Custom Event Cake Inquiry</option>
+              <option value="general-question">General Question</option>
+            </select>
+          </p>
+          <p>
+            <label for="pickup-date">Preferred Pickup Date (required):</label><br>
+            <input type="date" id="pickup-date" name="pickup_date" required min="2026-01-01">
+          </p>
+          <p>
+            <label for="item-details">Item Details &amp; Quantities (required):</label><br>
+            <textarea id="item-details" name="item_details" rows="4" cols="45" required minlength="5" placeholder="List the breads, pastries, or cake details you are interested in..."></textarea>
+          </p>
+          <p>
+            <label for="allergy-notes">Allergy Notes (if applicable):</label><br>
+            <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="45" placeholder="Please share any nut, dairy, gluten, or other dietary notes."></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Request</button>
+        </p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Location Information</h2>
+      <p><strong>North Star Bakery</strong></p>
+      <p>418 Maplewood Avenue, Northside</p>
+      <p>Phone: (555) 234-8910</p>
+      <p>
+        Conveniently located two blocks from the Maplewood Transit Station with 15-minute morning pickup parking
+        directly in front of the shop.
+      </p>
+    </section>
+
+    <section>
+      <h2>Hours of Operation</h2>
+      <ul>
+        <li><strong>Monday:</strong> Closed (Starter &amp; Prep Day)</li>
+        <li><strong>Tuesday – Friday:</strong> 6:30 AM – 5:00 PM</li>
+        <li><strong>Saturday – Sunday:</strong> 7:00 AM – 4:00 PM</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery. Handmade daily at 418 Maplewood Avenue.</p>
+    <p><a href="index.html">Return to Home</a> | <a href="products.html">View Products</a></p>
+  </footer>
+</body>
+</html>
