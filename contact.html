@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>North Star Bakery | Contact &amp; Pre-Orders</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -32,16 +33,19 @@
         below and our team will reply within one business day to confirm your request.
       </p>
 
-      <form action="#" method="post">
+      <p id="prefill-note" class="prefill-note" hidden></p>
+      <form action="#" method="post" novalidate>
         <fieldset>
           <legend>Your Contact Information</legend>
           <p>
             <label for="customer-name">Full Name (required):</label><br>
-            <input type="text" id="customer-name" name="customer_name" required minlength="2" maxlength="80" placeholder="e.g., Jordan Taylor">
+            <input type="text" id="customer-name" name="customer_name" required minlength="2" maxlength="80" placeholder="e.g., Jordan Taylor" aria-describedby="customer-name-error">
+            <span id="customer-name-error" class="form-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="customer-email">Email Address (required):</label><br>
-            <input type="email" id="customer-email" name="customer_email" required placeholder="you@example.com">
+            <input type="email" id="customer-email" name="customer_email" required placeholder="you@example.com" aria-describedby="customer-email-error">
+            <span id="customer-email-error" class="form-error" aria-live="polite"></span>
           </p>
         </fieldset>
 
@@ -49,27 +53,32 @@
           <legend>Pre-Order or Inquiry Details</legend>
           <p>
             <label for="request-type">Request Type (required):</label><br>
-            <select id="request-type" name="request_type" required>
+            <select id="request-type" name="request_type" required aria-describedby="request-type-error">
               <option value="">-- Please choose an option --</option>
               <option value="pre-order">Pre-Order Request</option>
               <option value="event-cake">Custom Event Cake Inquiry</option>
               <option value="general-question">General Question</option>
             </select>
+            <span id="request-type-error" class="form-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="pickup-date">Preferred Pickup Date (required):</label><br>
-            <input type="date" id="pickup-date" name="pickup_date" required min="2026-01-01">
+            <input type="date" id="pickup-date" name="pickup_date" required aria-describedby="pickup-date-error">
+            <span id="pickup-date-error" class="form-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="item-details">Item Details &amp; Quantities (required):</label><br>
-            <textarea id="item-details" name="item_details" rows="4" cols="45" required minlength="5" placeholder="List the breads, pastries, or cake details you are interested in..."></textarea>
+            <textarea id="item-details" name="item_details" rows="4" cols="45" required minlength="5" placeholder="List the breads, pastries, or cake details you are interested in..." aria-describedby="item-details-error"></textarea>
+            <span id="item-details-error" class="form-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="allergy-notes">Allergy Notes (if applicable):</label><br>
-            <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="45" placeholder="Please share any nut, dairy, gluten, or other dietary notes."></textarea>
+            <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="45" placeholder="Please share any nut, dairy, gluten, or other dietary notes." aria-describedby="allergy-notes-error"></textarea>
+            <span id="allergy-notes-error" class="form-error" aria-live="polite"></span>
           </p>
         </fieldset>
 
+        <p id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
         <p>
           <button type="submit">Submit Request</button>
         </p>

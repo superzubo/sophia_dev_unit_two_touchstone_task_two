@@ -379,3 +379,137 @@ footer a:focus-visible {
     align-self: flex-start;
   }
 }
+
+/* Touchstone 4: interactive products and form feedback */
+[hidden] {
+  display: none !important;
+}
+
+.product-filters,
+.preorder-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.product-filters button,
+.product-add-button,
+.quantity-button,
+.remove-button,
+.secondary-button,
+.button-link {
+  display: inline-block;
+  border: 1px solid #A84A24;
+  border-radius: 4px;
+  padding: 0.5rem 0.8rem;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.product-filters button,
+.product-add-button,
+.secondary-button,
+.button-link {
+  color: #FFFFFF;
+  background-color: #A84A24;
+}
+
+.product-filters button[aria-pressed="true"],
+.product-filters button:hover,
+.product-filters button:focus-visible,
+.product-add-button:hover,
+.product-add-button:focus-visible,
+.button-link:hover,
+.button-link:focus-visible {
+  color: #FFFFFF;
+  background-color: #2C1E16;
+}
+
+.product-add-button {
+  margin-top: 0.5rem;
+}
+
+.preorder-panel {
+  border: 2px solid #A84A24;
+  background-color: #EFE6D8;
+}
+
+.preorder-items {
+  padding-left: 1.25rem;
+}
+
+.preorder-items li {
+  margin-bottom: 0.85rem;
+}
+
+.preorder-item-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+}
+
+.quantity-button,
+.remove-button {
+  color: #2C1E16;
+  background-color: #FAF6F0;
+}
+
+.quantity-button:hover,
+.quantity-button:focus-visible,
+.remove-button:hover,
+.remove-button:focus-visible,
+.secondary-button:hover,
+.secondary-button:focus-visible {
+  color: #FFFFFF;
+  background-color: #2C1E16;
+}
+
+.preorder-total {
+  font-weight: 700;
+}
+
+.preorder-count {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.form-error {
+  display: block;
+  min-height: 1.4em;
+  color: #8B1E1E;
+  font-size: 0.9rem;
+}
+
+[aria-invalid="true"] {
+  border-color: #8B1E1E;
+  box-shadow: 0 0 0 1px #8B1E1E;
+}
+
+.form-status,
+.prefill-note {
+  border-left: 4px solid #A84A24;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  background-color: #EFE6D8;
+}
+
+.form-status {
+  font-weight: 600;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
