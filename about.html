@@ -4,19 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>North Star Bakery | About Us</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
-    <img src="assets/Bakery_c/bakery-logo_c.png" alt="North Star Bakery emblem featuring a wheat stalk and star">
-    <h1>About North Star Bakery</h1>
-    <nav aria-label="Main Navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
-      </ul>
-    </nav>
+    <div class="header-inner">
+      <div class="header-brand">
+        <img src="assets/Bakery_c/bakery-logo_c.png" alt="North Star Bakery emblem featuring a wheat stalk and star">
+        <h1>About North Star Bakery</h1>
+      </div>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html" aria-current="page">About Us</a></li>
+          <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
@@ -56,27 +61,29 @@
 
     <section>
       <h2>Meet Our Bakers</h2>
-      <article>
-        <h3>Clara Morales - Head Baker &amp; Founder</h3>
-        <p>
-          Clara oversees our wild sourdough starter and daily bread schedule, bringing 14 years of artisan baking
-          experience to every batch of country loaves and baguettes.
-        </p>
-      </article>
-      <article>
-        <h3>Devon Park - Lead Pastry Chef</h3>
-        <p>
-          Devon crafts our laminated croissants, seasonal danishes, and custom celebration cakes, balancing classic
-          French technique with cozy neighborhood flavors.
-        </p>
-      </article>
-      <article>
-        <h3>Samira Hassan - Hospitality &amp; Pre-Order Coordinator</h3>
-        <p>
-          Samira greets morning commuters at the counter and helps families and event planners coordinate pre-orders
-          and custom cake tastings.
-        </p>
-      </article>
+      <div class="team-grid">
+        <article>
+          <h3>Clara Morales - Head Baker &amp; Founder</h3>
+          <p>
+            Clara oversees our wild sourdough starter and daily bread schedule, bringing 14 years of artisan baking
+            experience to every batch of country loaves and baguettes.
+          </p>
+        </article>
+        <article>
+          <h3>Devon Park - Lead Pastry Chef</h3>
+          <p>
+            Devon crafts our laminated croissants, seasonal danishes, and custom celebration cakes, balancing classic
+            French technique with cozy neighborhood flavors.
+          </p>
+        </article>
+        <article>
+          <h3>Samira Hassan - Hospitality &amp; Pre-Order Coordinator</h3>
+          <p>
+            Samira greets morning commuters at the counter and helps families and event planners coordinate pre-orders
+            and custom cake tastings.
+          </p>
+        </article>
+      </div>
     </section>
   </main>
 
